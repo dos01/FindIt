@@ -59,4 +59,4 @@ FindIt is a premium, modern lost and found platform built with React and TypeScr
 This project is open-source and available under the MIT License.
 
 ---
-Built with ❤️ by FindIt Team
+Built with ❤️ by Dr. Doolittle

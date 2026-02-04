@@ -194,6 +194,10 @@ function App() {
                     onSubmit={(item) => { setItems([item, ...items]); setIsModalOpen(false); }}
                 />
             )}
+
+            <footer style={{ textAlign: 'center', padding: '40px 0', opacity: 0.7 }}>
+                <p>Built with ❤️ by Dr. Doolittle</p>
+            </footer>
         </div>
     )
 }
